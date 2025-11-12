@@ -1,0 +1,122 @@
+.fondo-producto {
+  background: radial-gradient(circle at center, #c92b00 0%, #9e2000 70%, #6a0f00 100%);
+  min-height: 100vh;
+  padding: 60px 40px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Títulos */
+.titulos-productos {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  color: #fff;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+}
+
+.titulos-productos h1 {
+  font-weight: 700;
+  font-size: 2rem;
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* Cards */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.producto-card {
+  background-color: #fff;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: 1px solid #ddd;
+}
+
+.producto-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+.product-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Texto */
+.card-body {
+  padding: 12px 14px;
+}
+
+.card-title {
+  font-size: 16px;
+  font-weight: 500;
+  color: #000;
+  margin-bottom: 6px;
+}
+
+.card-price {
+  font-size: 14px;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 12px;
+}
+
+/* Botonera igual a la imagen */
+.botonera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn-comprar {
+  background-color: #f2f2f2;
+  border: 1px solid #ccc;
+  color: #000;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 4px 14px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.btn-comprar:hover {
+  background-color: #ddd;
+}
+
+/* Íconos */
+.iconos {
+  display: flex;
+  gap: 8px;
+}
+
+.icono {
+  background: none;
+  border: none;
+  color: #000;
+  font-size: 18px;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.icono:hover {
+  transform: scale(1.2);
+  color: #e03b00;
+}
+
+/* Animación general */
+@keyframes fadeSlideIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  opacity: 0;
+  animation: fadeSlideIn 0.8s ease forwards;
+}

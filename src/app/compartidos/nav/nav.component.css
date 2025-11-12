@@ -1,0 +1,10 @@
+.navbar-logo{
+    width: 80px ;
+    height: 80px;
+}
+/* Estilo cuando el ítem está activo (cuando coincide la ruta actual) */
+.nav-list li.active a {
+  color: #007BFF; /* Color azul para el activo */
+  font-weight: bold; /* Negrita */
+  border-bottom: 2px solid #007BFF; /* Línea inferior para destacar */
+}

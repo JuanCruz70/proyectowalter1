@@ -1,0 +1,59 @@
+<!-- Título centrado con animación -->
+<h1 class="text-center my-4 fade-in">OFERTAS</h1>
+
+<!-- Contenedor principal de las tarjetas de ofertas, con animación -->
+<div class="card-container fade-in">
+
+  <!-- Verifica si existe el array "Ofertas" y si tiene elementos -->
+  <ng-container *ngIf="Ofertas && Ofertas.length">
+
+    <!-- Recorre cada elemento del array "Ofertas" -->
+    <ng-container *ngFor="let oferta of Ofertas">
+
+      <!-- Muestra la tarjeta solo si la oferta está disponible -->
+      <div *ngIf="oferta.disponibilidad" class="card oferta-card fade-in">
+
+        <!-- Imagen del producto con animación -->
+        <img [src]="oferta.imagen" alt="{{ oferta.nombre }}" class="product-image fade-in">
+
+        <!-- Cuerpo de la tarjeta -->
+        <div class="card-body fade-in">
+
+          <!-- Título del producto -->
+          <h2 class="card-title fade-in">{{ oferta.nombre }}</h2>
+
+          <!-- Descripción del producto -->
+          <p class="card-text fade-in">{{ oferta.descripcion }}</p>
+
+          <!-- Precio del producto, formateado como moneda -->
+          <p class="card-price fade-in">Precio: {{ oferta.precio | currency }}</p>
+
+          <!-- Botones de acción: agregar al carrito y agregar a favoritos -->
+          <div class="d-flex justify-content-center align-items-center gap-2 fade-in">
+
+            <!-- Botón para agregar la oferta al carrito -->
+            <button type="button" class="btn btn-outline-primary fade-in" (click)="agregar(oferta)">
+              <i class="bi bi-cart-plus fade-in"></i>
+            </button>
+
+            <!-- Botón para agregar la oferta a la lista de favoritos -->
+            <button type="button" class="btn btn-outline-danger fade-in" (click)="agregarAFavoritos(oferta)">
+              <i class="bi bi-heart fade-in"></i>
+            </button>
+
+          </div> <!-- Fin botones -->
+
+        </div> <!-- Fin card-body -->
+      </div> <!-- Fin tarjeta de oferta -->
+    </ng-container>
+  </ng-container>
+</div> <!-- Fin contenedor de tarjetas -->
+
+<!-- Botón flotante de WhatsApp -->
+<a 
+  href="https://wa.me/5491123456789?text=Hola!%20Estoy%20interesado%20en%20los%20productos." 
+  class="whatsapp-button" 
+  target="_blank" 
+  aria-label="Contactar por WhatsApp">
+  <i class="bi bi-whatsapp"></i>
+</a>

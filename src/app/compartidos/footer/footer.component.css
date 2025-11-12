@@ -1,0 +1,47 @@
+.footer {
+  background-color: #212529;
+  color: #fff;
+  padding: 20px 0;
+  font-family: 'Segoe UI', sans-serif;
+  width: 100%;
+  margin-top: auto; /* Para empujarlo hacia abajo */
+}
+
+.social-icons a {
+  color: #ffffff;
+  margin: 0 10px;
+  font-size: 1.3rem;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #0d6efd; /* Azul Bootstrap */
+}
+.footer {
+   
+    padding: 20px 0;
+  }
+
+  .social-icons a {
+    margin: 0 10px;
+    font-size: 24px;
+    text-decoration: none;
+    transition: transform 0.2s;
+  }
+
+  .facebook {
+    color: #3b5998;
+  }
+
+  .bi-twitter {
+    color: #1da1f2;
+  }
+
+  .bi-instagram {
+    color: #e1306c;
+  }
+
+  .social-icons a:hover {
+    transform: scale(1.2);
+  }
+

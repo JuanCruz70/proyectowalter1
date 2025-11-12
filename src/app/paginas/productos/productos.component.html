@@ -1,0 +1,42 @@
+<div class="fondo-producto fade-in">
+
+  <!-- Títulos -->
+  <div class="text-center titulos-productos fade-in">
+    <h1>Productos únicos <br> <span>Sin comparación</span></h1>
+    <h1>Todo lo mejor <br> <span>En tu mesa</span></h1>
+  </div>
+
+  <!-- Contenedor de productos -->
+  <div class="card-container fade-in">
+    <ng-container *ngIf="ProductosFiltrados.length > 0; else noResultados">
+      <div *ngFor="let producto of ProductosFiltrados" class="card producto-card fade-in">
+
+        <!-- Imagen del producto -->
+        <img [src]="producto.imagen" alt="{{ producto.nombre }}" class="product-image">
+
+        <!-- Cuerpo -->
+        <div class="card-body">
+          <h2 class="card-title">{{ producto.nombre }}</h2>
+          <p class="card-price">{{ producto.precio | currency:'ARS':'symbol':'1.0-0' }}</p>
+
+          <!-- Botones -->
+          <div class="botonera">
+            <button type="button" class="btn-comprar" (click)="agregar(producto)">Comprar</button>
+            <div class="iconos">
+              <button type="button" class="icono" (click)="agregarAFavoritos(producto)">
+                <i class="bi bi-heart"></i>
+              </button>
+              <button type="button" class="icono" (click)="agregar(producto)">
+                <i class="bi bi-cart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </ng-container>
+
+    <ng-template #noResultados>
+      <p class="text-center text-light">No se encontraron productos.</p>
+    </ng-template>
+  </div>
+</div>
